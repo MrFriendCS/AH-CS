@@ -10,20 +10,19 @@ They will work with [DB Browser for SQLite](https://sqlitebrowser.org/).
 ## Auto Increment
 
 Auto increment can be used to automatically generate values for a field, normally the primary key.
-When a record is added to a table the value for the primary key is omitted and the 
+When a record is added to a table the value for the primary key is omitted, but it is added automatically.
 
 
 ### Create a table
 
 ``` sql
 CREATE TABLE IF NOT EXISTS Person (
-    test_id INTEGER NOT NULL,
+    test_id INTEGER PRIMARY KEY AUTOINCREMENT,
     name VARCHAR(20),
     age INTEGER
         CHECK (age >= 0),
     height REAL
-        CHECK (height >= 0.3),
-    PRIMARY KEY (test_id AUTOINCREMENT)
+        CHECK (height >= 0.3)
 );
 ```
 
@@ -45,7 +44,7 @@ INSERT INTO Person (name, age, height)
 
 ``` sql
 SELECT *
-    FROM Test;
+    FROM Person;
 ```
 
 
@@ -53,6 +52,6 @@ SELECT *
 
 | test_id | name | age  | height |
 | ------- | ---- | ---- | ------ |
-| 1       | Alan | 5    | 1.23 |
+| 1       | Sam  | 5    | 1.23 |
 | 2       | Beth | 13   | 1.65 |
 | 3       | Ivy  | 9    | 1.42 |

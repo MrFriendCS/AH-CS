@@ -59,8 +59,8 @@ INSERT INTO Manufacturer
 # Insert new data
 cursor.execute(new_data)
 
-# Commit the new data
-conn.commit()
+# Commit the new change
+connection.commit()
 ```
 
 
@@ -107,4 +107,7 @@ DROP TABLE IF EXISTS Manufacturer;
 
 # Run query to delete the data
 cursor.execute(drop_table)
+
+# Commit the new change
+connection.commit()
 ```

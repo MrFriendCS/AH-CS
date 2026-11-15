@@ -56,9 +56,9 @@ def traverse_linked_list(head):
 
 ``` python
 # Create nodes
-node1 = Node(12)
-node2 = Node(3)
-node3 = Node(19)
+node1 = NodeSingle(12)
+node2 = NodeSingle(3)
+node3 = NodeSingle(19)
 
 # Link nodes
 node1.set_next(node2)

@@ -83,7 +83,7 @@ class Pupil(Person):
            """
         
         # Use superclass initilisation
-        super.__init__(name, age)
+        super().__init__(name, age)
         
         # Sub-class property - Private
         self.__year_group: str = year_group
