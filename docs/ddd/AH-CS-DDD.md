@@ -17,12 +17,13 @@ When a record is added to a table the value for the primary key is omitted, but 
 
 ``` sql
 CREATE TABLE IF NOT EXISTS Person (
-    test_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    person_id INTEGER,
     name VARCHAR(20),
     age INTEGER
         CHECK (age >= 0),
     height REAL
-        CHECK (height >= 0.3)
+        CHECK (height >= 0.3),
+     PRIMARY KEY (person_id AUTOINCREMENT)
 );
 ```
 
@@ -50,8 +51,8 @@ SELECT *
 
 #### Output
 
-| test_id | name | age  | height |
-| ------- | ---- | ---- | ------ |
-| 1       | Sam  | 5    | 1.23 |
-| 2       | Beth | 13   | 1.65 |
-| 3       | Ivy  | 9    | 1.42 |
+| person_id | name | age  | height |
+| --------- | ---- | ---- | ------ |
+| 1         | Sam  | 5    | 1.23 |
+| 2         | Beth | 13   | 1.65 |
+| 3         | Ivy  | 9    | 1.42 |
