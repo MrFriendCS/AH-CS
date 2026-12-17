@@ -8,7 +8,7 @@ class NodeSingle:
     def __init__(self, data=None, next_pointer=None):
         """Object constructor method.  Automatically called when an object is created."""
 
-        # Class properties - Private
+        # Instance properties - Private
         self.__data = data
         self.__next_pointer = next_pointer
     
@@ -17,7 +17,7 @@ class NodeSingle:
         return f"Data: {self.__data}"
     
     
-    # Class methods - Public
+    # Instance methods - Public
 
     def get_data(self):
         """Getter method for data."""
@@ -41,7 +41,7 @@ def traverse_linked_list(head):
     """Traverse a singly linked list from head to tail.  Must not be an empty list."""
     
     # Loop while linked to next node
-    while head.get_next() != None:
+    while head.get_next() NOT None:
         
         # Display current node data
         print(head.get_data())

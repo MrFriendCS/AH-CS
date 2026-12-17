@@ -28,7 +28,7 @@ while sort == True:
             
             # Swap values
             temp = array[index]
-            array[index]  = array[index + 1]
+            array[index] = array[index + 1]
             array[index + 1] = temp
             
             # Sorting still needed
@@ -41,7 +41,7 @@ while sort == True:
 
 ## Insertion Sort
 
-``` Python
+``` python
 # Initialise variables
 array: list[float] = [7.1, 2.9, 4.3, 5.7, 3.2, 6.1, 1.9]
 
@@ -57,10 +57,10 @@ for index in range(1, len(array)):
     # Get current position
     position = index
     
-    # Loop if current value is smaller then value to the left
+    # Loop while current value is smaller then value to the left
     while (position > 0) and (current_value < array[position-1]):
         
-        # Move value left
+        # Move value right
         array[position] = array[position-1]
         
         # Decrement position
@@ -73,7 +73,9 @@ for index in range(1, len(array)):
 
 ## Binary Search
 
-``` Python
+A array must be in order before a binary search can be used.
+
+``` python
 # Initialise variables
 array: list[int] = [3, 18, 21, 29, 51, 76, 82]
 target: int = 51
@@ -85,7 +87,7 @@ end: int = len(array) - 1
 # Result
 found: bool = False
 
-# Loop until found, or all elements checked
+# Loop until found, or search range is empty
 while not found and (start <= end):
     
     # Calculate mid point of array to be searched

@@ -111,8 +111,8 @@ for _ in range(5):
 ## main()
 
 Functions in a program can be tested if all code is within functions.
-However, if the file is imported by another file to be tested, it should not run.
-This can be achieved by adding the following code.
+When a Python file is imported as a module, the functions and classes it contains become available to the importing program.
+The following code ensures that the main() function is only called automatically when the file is run directly.
 
 ``` python
 if __name__ == '__main__':

@@ -1,5 +1,15 @@
 # Object-Orientated Programming (OOP)
 
+
+## Notes
+
+OOP can use private and public instance properties (variables).
+In Python, this is not quite true so name mangling is used.
+This makes the instance properties a little harder to access, as if they were private.
+
+
+## Introduction
+
 Classes create objects.  Objects have properties and methods.
 
 An object is a way of representing _something_ in software, e.g. a person or a vehicle.
@@ -97,8 +107,9 @@ class Pupil(Person):
         self.__year_group = year_group
         
     def info(self) -> tuple[str, int, str]:
-        """Method to access pupil information.""" \
-        + """Overwrites superclass method."""
+        """Method to access pupil information.
+        Overrides superclass method.
+        """
         
         return self.get_name(), self.get_age(), self.__year_group
 ```
@@ -132,7 +143,7 @@ The data to create an array of objects could be read from a file.
 
 ``` python
 # Data for the objects
-people: list[str] = ['Alan,24','Beth,23','Carl,22','Dina,21']
+people: list[str] = ['Alan, 24', 'Beth, 23', 'Carl, 22', 'Dina, 21']
 ```
 
 Create an empty array.
@@ -152,8 +163,8 @@ for index in range(len(people)):
     data = people[index].split(',')
     
     # Extract values
-    name = data[0]
-    age = int(data[1])
+    name = strip(data[0])
+    age = int(strip(data[1]))
     
     # Create new object and append to array
     array_of_objects += [Person(name, age)]
