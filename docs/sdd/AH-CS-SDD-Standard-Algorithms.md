@@ -73,7 +73,7 @@ for index in range(1, len(array)):
 
 ## Binary Search
 
-The array must be sorted before a binary search can be used.
+The array must be in ascending order before a binary search can be used.
 
 ``` python
 # Initialise variables

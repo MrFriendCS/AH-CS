@@ -126,13 +126,11 @@ print(new_pupil.get_age())
 Example of overriding is shown below:
 
 ``` python
-# Introduce the person
-details = new_person.info()
-print(f'Hi, I\'m {details[0]}.  I\'m {details[1]} years old.')
+# Display person information
+print(new_person)
 
-# Introduce the pupil
-details = new_pupil.info()
-print(f'Hi, I\'m {details[0]}.  I\'m {details[1]} years old and in {details[2]}.')
+# Display pupil information
+print(new_pupil)
 ```
 
 
@@ -171,13 +169,10 @@ for index in range(len(people)):
 
 Loop for each object in array.
 
-```
+``` python
 # Loop for each object
 for index in range(len(array_of_objects)):
-    
-    # Get info about the current object
-    details = array_of_objects[index].info()
-    
+
     # Display info about the current object
-    print(f'Hi, I\'m {details[0]}.  I\'m {details[1]} years old.')
+    print(array_of_objects[index])
 ```
