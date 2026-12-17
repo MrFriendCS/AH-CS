@@ -57,7 +57,7 @@ for index in range(1, len(array)):
     # Get current position
     position = index
     
-    # Loop while current value is smaller then value to the left
+    # Loop while current value is smaller than value to the left
     while (position > 0) and (current_value < array[position-1]):
         
         # Move value right
@@ -73,7 +73,7 @@ for index in range(1, len(array)):
 
 ## Binary Search
 
-A array must be in order before a binary search can be used.
+The array must be sorted before a binary search can be used.
 
 ``` python
 # Initialise variables

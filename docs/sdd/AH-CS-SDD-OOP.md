@@ -163,8 +163,8 @@ for index in range(len(people)):
     data = people[index].split(',')
     
     # Extract values
-    name = strip(data[0])
-    age = int(strip(data[1]))
+    name = data[0].strip()
+    age = int(data[1].strip())
     
     # Create new object and append to array
     array_of_objects += [Person(name, age)]

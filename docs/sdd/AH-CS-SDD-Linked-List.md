@@ -41,7 +41,7 @@ def traverse_linked_list(head):
     """Traverse a singly linked list from head to tail.  Must not be an empty list."""
     
     # Loop while linked to next node
-    while head.get_next() NOT None:
+    while head.get_next() is not None:
         
         # Display current node data
         print(head.get_data())
