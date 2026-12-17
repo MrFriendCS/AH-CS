@@ -21,7 +21,7 @@ It is normal for `self` to be the first parameter of any method.  `self` refers 
 
 Properties and methods are kept private by using a double underscore (`__`) before the name of a property or method.
 If a property or method is private, it can only be accessed from within the object.
-This is know as ***encapsulation***.
+This is known as ***encapsulation***.
 Accessor (getter) and mutator (setter) methods will need to be provided to access or change the value of a private property.
 
 ``` python
@@ -33,7 +33,7 @@ class Person:
            Automatically called when an object is created.
            """
         
-        # Class properties - Private
+        # Instance properties - Private
         self.__name: str = name
         self.__age: int = age
 
@@ -69,7 +69,7 @@ print(new_person.get_age())
 ## Inheritance and Overriding
 
 New classes can be declared that inherit the properties and methods of an existing class. 
-The new class can be extend with additional properties and / or methods.
+The new class can be extended with additional properties and / or methods.
 
 A method can be overridden with a new method of the same name.
 
@@ -82,7 +82,7 @@ class Pupil(Person):
            Automatically called when an object is created.
            """
         
-        # Use superclass initilisation
+        # Use superclass initialisation
         super().__init__(name, age)
         
         # Sub-class property - Private
@@ -109,11 +109,11 @@ An example is shown below:
 # Create a new object
 new_pupil: Pupil = Pupil('Emma', 17, 'S5')
 
-# Display their age - Encapulation!
+# Display their age - Encapsulation!
 print(new_pupil.get_age())
 ```
 
-Example of overiding is shown below:
+Example of overriding is shown below:
 
 ``` python
 # Introduce the person

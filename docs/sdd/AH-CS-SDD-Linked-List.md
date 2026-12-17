@@ -13,7 +13,7 @@ class NodeSingle:
         self.__next_pointer = next_pointer
     
     def __str__(self):
-        """Overwrite print()."""
+        """Return the string representation of the object."""
         return f"Data: {self.__data}"
     
     
@@ -38,7 +38,7 @@ class NodeSingle:
 
 ``` python
 def traverse_linked_list(head):
-    """Traverse a singly linked list from head to tail."""
+    """Traverse a singly linked list from head to tail.  Must not be an empty list."""
     
     # Loop while linked to next node
     while head.get_next() != None:

@@ -18,7 +18,7 @@ two_d_array [2][4] = 3
 # Display 2D array
 print(two_d_array, "\n")
 
-# Dsiplay 2D array, row by row
+# Display 2D array, row by row
 for row in two_d_array:
 
     print(row)

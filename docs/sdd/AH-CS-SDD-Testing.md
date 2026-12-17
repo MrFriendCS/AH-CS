@@ -1,6 +1,6 @@
 # Testing
 
-Functions, records, and classes can be saved in seperate modules (`.py` files), and tested as standalone code.
+Functions, records, and classes can be saved in separate modules (`.py` files), and tested as standalone code.
 
 
 ## Assert

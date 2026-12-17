@@ -145,7 +145,7 @@ from random import randint
 print(randint(1, 6))
 ```
 
-To import multiple functions, records, or classes, they can be named individualy.
+To import multiple functions, records, or classes, they can be named individually.
 
 ``` python
 from random import randint, sample

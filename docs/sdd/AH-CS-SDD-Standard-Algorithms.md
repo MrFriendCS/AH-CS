@@ -34,7 +34,7 @@ while sort == True:
             # Sorting still needed
             sort = True
     
-    # Reduce the number elements to be checked
+    # Reduce the number of elements to be checked
     n = n - 1
 ```
 
@@ -57,7 +57,7 @@ for index in range(1, len(array)):
     # Get current position
     position = index
     
-    # Loop if current value is larger then value to the left
+    # Loop if current value is smaller then value to the left
     while (position > 0) and (current_value < array[position-1]):
         
         # Move value left
@@ -97,7 +97,7 @@ while not found and (start <= end):
         # Update result
         found = True
     
-    # Check if target value is greater than current value
+    # Check if current value is greater than target value
     elif array[mid] > target:
         
         # Update end of array to be searched

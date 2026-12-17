@@ -75,6 +75,9 @@ DELETE FROM Manufacturer
 
 # Run query to delete the data
 cursor.execute(delete_data)
+
+# Commit the change
+connection.commit()
 ```
 
 
@@ -105,7 +108,7 @@ drop_table = '''
 DROP TABLE IF EXISTS Manufacturer;
 '''
 
-# Run query to delete the data
+# Run query to delete the table
 cursor.execute(drop_table)
 
 # Commit the new change
