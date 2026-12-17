@@ -47,6 +47,10 @@ class Person:
         self.__name: str = name
         self.__age: int = age
 
+    def __str__(self) -> str:
+        """Return the string representation of the person."""
+        return f'{self.__name}, {self.__age}'
+
     def get_age(self) -> int:
         """Getter method for age."""
         return self.__age
@@ -58,11 +62,6 @@ class Person:
     def get_name(self) -> str:
         """Getter method for name."""
         return self.__name
-        
-    def info(self) -> tuple[str, int]:
-        """Method to access person information."""
-        
-        return self.__name, self.__age
 ```
 
 An example of instantiation, creating an object, is shown below:
@@ -97,6 +96,13 @@ class Pupil(Person):
         
         # Sub-class property - Private
         self.__year_group: str = year_group
+        
+    def __str__(self) -> str:
+        """Return the string representation of the pupil.
+
+        Overrides superclass method.
+        """
+        return f'{super().__str__()}, {self.__year_group}'
 
     def get_year_group(self) -> str:
         """Getter method for year_group."""
@@ -105,13 +111,6 @@ class Pupil(Person):
     def set_year_group(self, year_group: str='P1') -> None:
         """Setter method for year_group."""
         self.__year_group = year_group
-        
-    def info(self) -> tuple[str, int, str]:
-        """Method to access pupil information.
-        Overrides superclass method.
-        """
-        
-        return self.get_name(), self.get_age(), self.__year_group
 ```
 
 An example is shown below:
@@ -148,7 +147,7 @@ people: list[str] = ['Alan, 24', 'Beth, 23', 'Carl, 22', 'Dina, 21']
 
 Create an empty array.
 
-```
+``` python
 # Empty array
 array_of_objects: list[Person] = []
 ```
@@ -167,7 +166,7 @@ for index in range(len(people)):
     age = int(data[1].strip())
     
     # Create new object and append to array
-    array_of_objects += [Person(name, age)]
+    array_of_objects.append(Person(name, age))
 ```
 
 Loop for each object in array.
