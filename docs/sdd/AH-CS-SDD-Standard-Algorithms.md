@@ -66,7 +66,7 @@ for index in range(1, len(array)):
         # Decrement position
         position = position - 1
     
-    # Set current position to the original value
+    # Insert the saved value into its correct position
     array[position] = current_value
 ```
 

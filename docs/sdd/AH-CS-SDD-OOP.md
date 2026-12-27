@@ -3,9 +3,12 @@
 
 ## Notes
 
-OOP can use private and public instance properties (variables).
-In Python, this is not quite true so name mangling is used.
-This makes the instance properties a little harder to access, as if they were private.
+Encapsulation involves grouping an object's data and the methods that operate on it within a class, while controlling access to its internal state.
+
+In Python, a double underscore prefix causes name mangling.
+This discourages direct access to properties from outside the class, although it does not make them completely inaccessible.
+
+Public methods, such as getters and setters, can provide controlled access to an object's properties.
 
 
 ## Introduction
@@ -24,8 +27,7 @@ Objects have instance variables, also known as properties, and methods:
 The `class` keyword is used to declare the _blueprint_ for new objects.
 New classes are named using `CapitalisedWords`.
 
-A class contains a constructor method, `__init__`, which is used to create a new object.
-It is called automatically when an object is created.
+The `__init__` method is automatically called to initialise an object when it is instantiated.
 
 It is normal for `self` to be the first parameter of any method.  `self` refers to the current object.
 
@@ -81,6 +83,13 @@ New classes can be declared that inherit the properties and methods of an existi
 The new class can be extended with additional properties and / or methods.
 
 A method can be overridden with a new method of the same name.
+
+
+- Polymorphism: different classes responding to the same method call in different ways.
+
+- Method overriding: a subclass providing its own implementation of an inherited method.
+
+- An example using a Person object and a Pupil object that both respond to `str()` through their respective __str__() methods.
 
 ``` python
 class Pupil(Person):

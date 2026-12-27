@@ -28,7 +28,7 @@ try:
     assert 1 == 1
     print('Pass: 1 == 1')
 
-except:
+except AssertionError:
     print('Fail: 1 == 1')
 
 
@@ -37,6 +37,6 @@ try:
     assert 1 == 2
     print('Pass: 1 == 2')
 
-except:
+except AssertionError:
     print('Fail: 1 == 2')
 ```

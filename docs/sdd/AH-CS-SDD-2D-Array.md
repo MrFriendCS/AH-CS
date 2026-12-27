@@ -23,3 +23,18 @@ for row in two_d_array:
 
     print(row)
 ```
+
+```
+# Loop for each row
+for row in range(len(two_d_array)):
+    
+    # Blank line
+    print()
+    
+    # Loop for each column
+    for col in range(len(two_d_array[0])):
+        
+        # Display position and value
+        print(str(row) + "," + str(col) + " = "
+              + str(two_d_array[row][col]))
+```
