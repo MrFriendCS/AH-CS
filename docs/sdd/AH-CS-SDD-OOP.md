@@ -10,6 +10,7 @@ This discourages direct access to properties from outside the class, although it
 
 Public methods, such as getters and setters, can provide controlled access to an object's properties.
 
+Special methods that begin and end with double underscores, such as `__init__()` and `__str__()`, are not subject to name mangling.
 
 ## Introduction
 
@@ -27,7 +28,7 @@ Objects have instance variables, also known as properties, and methods:
 The `class` keyword is used to declare the _blueprint_ for new objects.
 New classes are named using `CapitalisedWords`.
 
-The `__init__` method is automatically called to initialise an object when it is instantiated.
+The `__init__()` method is automatically called to initialise an object when it is instantiated.
 
 It is normal for `self` to be the first parameter of any method.  `self` refers to the current object.
 
@@ -87,7 +88,8 @@ A method can be overridden with a new method of the same name.
 
 - Method overriding: a subclass providing its own implementation of an inherited method.
 
-- An example using a Person object and a Pupil object that both respond to `str()` through their respective `__str__()` methods.
+Both Person and Pupil objects respond to str().
+The method executed depends on the class of the object.
 
 ``` python
 class Pupil(Person):
@@ -130,7 +132,7 @@ new_pupil: Pupil = Pupil('Emma', 17, 'S5')
 print(new_pupil.get_age())
 ```
 
-Example of overriding and polymorphism is shown below:
+An example of overriding and polymorphism is shown below:
 
 ``` python
 # Display person information

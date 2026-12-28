@@ -3,6 +3,9 @@
 
 ## Connect to Database
 
+The following example provides a template for connecting to a database.
+Insert the required database operations where indicated, before closing the connection.
+
 ``` python
 # Get extra code
 import sqlite3
@@ -87,7 +90,7 @@ connection.commit()
 # SQL to delete data
 delete_data = '''
 DELETE FROM Manufacturer
-    WHERE name LIKE "%and%";
+    WHERE name LIKE '%and%';
 '''
 
 # Run query to delete the data

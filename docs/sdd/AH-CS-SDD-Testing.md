@@ -54,6 +54,9 @@ except AssertionError:
 
 #### Example
 
+If an assertion passes, execution continues without displaying a message.
+If an assertion fails, an `AssertionError` is raised.
+
 ``` python
 def calculate_area(length: int, width: int) -> int:
     """Calculate area."""

@@ -76,7 +76,7 @@ print(f'Enjoy a raspberry pie for only £{pi*2:.2f}!')
 An f-string can align text.
 
 ``` python
-print(f'Left: {1:<5} Center: {2:^5} Right: {3:>5}')
+print(f'Left: {1:<5} Centre: {2:^5} Right: {3:>5}')
 
 ```
 
