@@ -117,24 +117,27 @@ for row in result:
 ```
 
 
-## Query the Database - Parametised
+## Query the Database - Parameterised
+
+A parameterised query uses placeholders for values in an SQL statement.
+The values are supplied separately when the query is executed.
+This helps prevent SQL injection.
 
 ``` python
 manufacturer_id = 441
 
-
-query = f'''
+query = '''
 SELECT *
     FROM Manufacturer
-    WHERE manufacturerID {manufacturer_id};
+    WHERE manufacturerID = ?;
 '''
 
 # Run query and store result
-result = cursor.execute(query)
+result = cursor.execute(query, (manufacturer_id,))
 
 # Display each row
 for row in result:
-    
+
     # Display row
     print(row)
 ```
