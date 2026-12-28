@@ -31,10 +31,8 @@ The `__init__` method is automatically called to initialise an object when it is
 
 It is normal for `self` to be the first parameter of any method.  `self` refers to the current object.
 
-Properties and methods are kept private by using a double underscore (`__`) before the name of a property or method.
-If a property or method is private, it can only be accessed from within the object.
-This is known as ***encapsulation***.
-Accessor (getter) and mutator (setter) methods will need to be provided to access or change the value of a private property.
+In Python, a double underscore (__) prefix is used to indicate that a property or method is intended to be private.
+Accessor (getter) and mutator (setter) methods can be provided to allow controlled access to private properties.
 
 ``` python
 class Person:
@@ -89,7 +87,7 @@ A method can be overridden with a new method of the same name.
 
 - Method overriding: a subclass providing its own implementation of an inherited method.
 
-- An example using a Person object and a Pupil object that both respond to `str()` through their respective __str__() methods.
+- An example using a Person object and a Pupil object that both respond to `str()` through their respective `__str__()` methods.
 
 ``` python
 class Pupil(Person):
@@ -132,7 +130,7 @@ new_pupil: Pupil = Pupil('Emma', 17, 'S5')
 print(new_pupil.get_age())
 ```
 
-Example of overriding is shown below:
+Example of overriding and polymorphism is shown below:
 
 ``` python
 # Display person information

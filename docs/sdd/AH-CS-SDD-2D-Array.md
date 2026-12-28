@@ -24,7 +24,7 @@ for row in two_d_array:
     print(row)
 ```
 
-```
+``` python
 # Loop for each row
 for row in range(len(two_d_array)):
     

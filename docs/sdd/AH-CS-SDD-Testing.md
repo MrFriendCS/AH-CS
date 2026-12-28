@@ -6,7 +6,7 @@ Functions, records, and classes can be saved in separate modules (`.py` files), 
 ## Assert
 
 The keyword `assert` is used for testing.
-If the assertion is incorrect, an exception is thrown.
+If the condition evaluates to `False`, an `AssertionError` exception is raised.
 
 ``` python
 # Will not throw an exception
@@ -49,4 +49,26 @@ try:
 except AssertionError:
 
     print('Fail: 1 == 2')
+```
+
+
+#### Example
+
+``` python
+def calculate_area(length: int, width: int) -> int:
+    """Calculate area."""
+    
+    # Initialise variable
+    area: int = 0
+    
+    # Calculate area
+    area = length * width
+    
+    # Return answer
+    return area
+
+
+assert calculate_area(5, 3) == 15
+assert calculate_area(4, 2) == 8
+assert calculate_area(0, 5) == 0
 ```

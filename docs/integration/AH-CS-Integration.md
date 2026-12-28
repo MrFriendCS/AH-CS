@@ -64,6 +64,23 @@ connection.commit()
 ```
 
 
+## Modify Data
+
+```
+query = '''
+UPDATE Manufacturer
+    SET telephone = '01415437213'
+    WHERE manufacturerID = 441;
+'''
+
+# Run query to update the data
+cursor.execute(update_data)
+
+# Commit the change
+connection.commit()
+```
+
+
 ## Delete Data
 
 ``` python
@@ -81,7 +98,7 @@ connection.commit()
 ```
 
 
-## Query the Database
+## Query the Database - Unformatted
 
 ``` python
 query = '''
@@ -97,6 +114,28 @@ for row in result:
     
     # Display row
     print(row)
+```
+
+
+## Query the Database - Formatted
+
+```
+query = '''
+SELECT name, telephone
+    FROM Manufacturer;
+'''
+
+# Run query and store result
+result = cursor.execute(query)
+
+# Display headings
+print(f'{"Manufacturer":<25} Telephone')
+print('-' * 38)
+
+# Display formatted results
+for row in result:
+
+    print(f'{row[0]:<25} {row[1]}')
 ```
 
 

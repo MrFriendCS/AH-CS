@@ -126,7 +126,8 @@ if __name__ == '__main__':
 
 ### All Code
 
-To import all functions, records, and classes from a module use `import` _module name_.
+To import a module, use `import` followed by the module name.
+Its functions and classes can then be accessed using the module name.
 
 ``` python
 import random
