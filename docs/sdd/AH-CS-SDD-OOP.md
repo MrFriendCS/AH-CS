@@ -88,7 +88,7 @@ A method can be overridden with a new method of the same name.
 
 - Method overriding: a subclass providing its own implementation of an inherited method.
 
-Both Person and Pupil objects respond to str().
+Both `Person` and `Pupil` objects respond to `str()`.
 The method executed depends on the class of the object.
 
 ``` python
