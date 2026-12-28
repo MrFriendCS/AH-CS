@@ -20,23 +20,33 @@ assert 1 == 2
 ### Try, Except
 
 Initially, the code in `try` is run.
-If an exception is thrown, the code in `except` is then run.
+
+If an exception is thrown by the `assert` result being `False`, the code in `except` is then run.
+
+
+#### Example - No exception thrown
 
 ``` python
-# Will not throw an exception
 try:
+
     assert 1 == 1
     print('Pass: 1 == 1')
 
 except AssertionError:
+
     print('Fail: 1 == 1')
+```
 
 
-# Will throw an exception
+#### Example - Exception thrown
+
+``` python
 try:
+
     assert 1 == 2
     print('Pass: 1 == 2')
 
 except AssertionError:
+
     print('Fail: 1 == 2')
 ```
