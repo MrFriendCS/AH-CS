@@ -31,7 +31,7 @@ The `__init__` method is automatically called to initialise an object when it is
 
 It is normal for `self` to be the first parameter of any method.  `self` refers to the current object.
 
-In Python, a double underscore (__) prefix is used to indicate that a property or method is intended to be private.
+In Python, a double underscore (`__`) prefix is used to indicate that a property or method is intended to be private.
 Accessor (getter) and mutator (setter) methods can be provided to allow controlled access to private properties.
 
 ``` python

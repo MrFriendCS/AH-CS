@@ -25,7 +25,7 @@ connection.close()
 
 ## Create a Table
 
-```python
+``` python
 # Create a table in the database.
 
 # SQL to create a table - if it does not exist
@@ -66,8 +66,8 @@ connection.commit()
 
 ## Modify Data
 
-```
-query = '''
+``` python
+update_data = '''
 UPDATE Manufacturer
     SET telephone = '01415437213'
     WHERE manufacturerID = 441;
@@ -117,9 +117,32 @@ for row in result:
 ```
 
 
+## Query the Database - Parametised
+
+``` python
+manufacturer_id = 441
+
+
+query = f'''
+SELECT *
+    FROM Manufacturer
+    WHERE manufacturerID {manufacturer_id};
+'''
+
+# Run query and store result
+result = cursor.execute(query)
+
+# Display each row
+for row in result:
+    
+    # Display row
+    print(row)
+```
+
+
 ## Query the Database - Formatted
 
-```
+``` python
 query = '''
 SELECT name, telephone
     FROM Manufacturer;

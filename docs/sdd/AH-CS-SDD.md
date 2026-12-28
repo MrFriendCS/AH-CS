@@ -110,7 +110,7 @@ for _ in range(5):
 
 ## main()
 
-Functions in a program can be tested if all code is within functions.
+Organising a program into functions allows individual components to be tested independently.
 When a Python file is imported as a module, the functions and classes it contains become available to the importing program.
 The following code ensures that the `main()` function is only called automatically when the file is run directly.
 
